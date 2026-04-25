@@ -24,6 +24,10 @@ text of the [GNU LGPL] and [GNU GPL] for details.
 
 ## What’s new
 
+### Version 1.7.1 news (unreleased)
+
+  * [MPC] was updated from version 1.4.0 to 1.4.1.
+
 ### Version 1.7.0 news (2026-03-19)
 
   * The crate now requires rustc version 1.71.0 or later.
@@ -42,7 +46,7 @@ This crate contains three modules:
   * [`mpc`] provides external FFI bindings to [MPC].
 
 The versions provided by this crate release are [GMP] version 6.3.0, [MPFR]
-version 4.2.2, and [MPC] version 1.4.0.
+version 4.2.2, and [MPC] version 1.4.1.
 
 If you want a high-level API, consider using [Rug][rug crate], a crate
 which provides integers and floating-point numbers with arbitrary
