@@ -5,7 +5,7 @@ modification, are permitted in any medium without royalty provided the
 copyright notice and this notice are preserved. This file is offered
 as-is, without any warranty. -->
 
-Version 1.7.1 (unreleased)
+Version 1.7.1 (2026-04-25)
 ==========================
 
   * [MPC] was updated from version 1.4.0 to 1.4.1.

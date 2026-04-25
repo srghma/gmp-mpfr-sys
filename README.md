@@ -24,7 +24,7 @@ text of the [GNU LGPL] and [GNU GPL] for details.
 
 ## What’s new
 
-### Version 1.7.1 news (unreleased)
+### Version 1.7.1 news (2026-04-25)
 
   * [MPC] was updated from version 1.4.0 to 1.4.1.
 
