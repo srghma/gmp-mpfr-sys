@@ -1150,7 +1150,7 @@ extern "C" {
     /// See: [`mpf_set_si`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fset_005fsi)
     #[link_name = "__gmpf_set_si"]
     pub fn mpf_set_si(rop: mpf_ptr, op: c_long);
-    /// See: [`mpf_set_default_prec`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fset_005fdefault_005fprec)
+    /// See: [`mpf_set_d`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fset_005fd)
     #[link_name = "__gmpf_set_d"]
     pub fn mpf_set_d(rop: mpf_ptr, op: f64);
     /// See: [`mpf_set_z`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fset_005fz)
@@ -1267,7 +1267,7 @@ extern "C" {
     /// See: [`mpn_cmp`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fcmp)
     #[link_name = "__gmpf_cmp"]
     pub fn mpf_cmp(op1: mpf_srcptr, op2: mpf_srcptr) -> c_int;
-    /// See: [`mpq_cmp_z`](../C/GMP/constant.Rational_Number_Functions.html#index-mpq_005fcmp_005fz)
+    /// See: [`mpf_cmp_z`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fcmp_005fz)
     #[link_name = "__gmpf_cmp_z"]
     pub fn mpf_cmp_z(op1: mpf_srcptr, op2: mpz_srcptr) -> c_int;
     /// See: [`mpf_cmp_d`](../C/GMP/constant.Floating_point_Functions.html#index-mpf_005fcmp_005fd)
@@ -1359,7 +1359,7 @@ extern "C" {
     /// See: [`mpn_add`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fadd)
     #[link_name = "__gmpn_add"]
     pub fn mpn_add(rp: mp_ptr, s1p: mp_srcptr, s1n: size_t, s2p: mp_srcptr, s2n: size_t) -> limb_t;
-    /// See: [`mpn_cnd_sub_n`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fcnd_005fsub_005fn)
+    /// See: [`mpn_sub_n`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fsub_005fn)
     #[link_name = "__gmpn_sub_n"]
     pub fn mpn_sub_n(rp: mp_ptr, s1p: mp_srcptr, s2p: mp_srcptr, n: size_t) -> limb_t;
     /// See: [`mpn_sub_1`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fsub_005f1)
@@ -1434,7 +1434,7 @@ extern "C" {
     /// See: [`mpn_divexact_by3c`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fdivexact_005fby3c)
     #[link_name = "__gmpn_divexact_by3c"]
     pub fn mpn_divexact_by3c(rp: mp_ptr, sp: mp_srcptr, n: size_t, carry: limb_t) -> limb_t;
-    /// See: [`mpn_divmod_1`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fdivmod_005f1)
+    /// See: [`mpn_mod_1`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005fmod_005f1)
     #[link_name = "__gmpn_mod_1"]
     pub fn mpn_mod_1(s1p: mp_srcptr, s1n: size_t, s2limb: limb_t) -> limb_t;
     /// See: [`mpn_lshift`](../C/GMP/constant.Low_level_Functions.html#index-mpn_005flshift)

@@ -1114,10 +1114,10 @@ extern "C" {
     /// See: [`mpfr_inp_str`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005finp_005fstr)
     #[link_name = "__gmpfr_inp_str"]
     pub fn inp_str(rop: mpfr_ptr, stream: *mut FILE, base: c_int, rnd: rnd_t) -> usize;
-    /// See: [`mpfr_fpif_export`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005ffpip_005fexport)
+    /// See: [`mpfr_fpif_export`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005ffpif_005fexport)
     #[link_name = "__gmpfr_fpif_export"]
     pub fn fpif_export(stream: *mut FILE, op: mpfr_ptr) -> c_int;
-    /// See: [`mpfr_fpif_import`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005ffpip_005fimport)
+    /// See: [`mpfr_fpif_import`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005ffpif_005fimport)
     #[link_name = "__gmpfr_fpif_import"]
     pub fn fpif_import(op: mpfr_ptr, stream: *mut FILE) -> c_int;
     /// See: [`mpfr_dump`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005fdump)
@@ -1468,7 +1468,7 @@ extern "C" {
     /// See: [`mpfr_flags_set`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005fflags_005fset)
     #[link_name = "mpfr_flags_set"]
     pub fn flags_set(mask: flags_t);
-    /// See: [`mpfr_flags_test `](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005fflags_005ftest)
+    /// See: [`mpfr_flags_test`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005fflags_005ftest)
     #[link_name = "mpfr_flags_test"]
     pub fn flags_test(mask: flags_t) -> flags_t;
     /// See: [`mpfr_flags_save`](../C/MPFR/constant.MPFR_Interface.html#index-mpfr_005fflags_005fsave)

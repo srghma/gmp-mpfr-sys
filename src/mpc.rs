@@ -388,7 +388,7 @@ extern "C" {
     /// See: [`mpc_add_fr`](../C/MPC/constant.Complex_Functions.html#index-mpc_005fadd_005ffr)
     #[link_name = "mpc_add_fr"]
     pub fn add_fr(rop: mpc_ptr, op1: mpc_srcptr, op2: mpfr_srcptr, rnd: rnd_t) -> c_int;
-    /// See: [`mpc_fr_sub`](../C/MPC/constant.Complex_Functions.html#index-mpc_005ffr_005fsub)
+    /// See: [`mpc_sub`](../C/MPC/constant.Complex_Functions.html#index-mpc_005fsub)
     #[link_name = "mpc_sub"]
     pub fn sub(rop: mpc_ptr, op1: mpc_srcptr, op2: mpc_srcptr, rnd: rnd_t) -> c_int;
     /// See: [`mpc_sub_fr`](../C/MPC/constant.Complex_Functions.html#index-mpc_005fsub_005ffr)
@@ -629,35 +629,35 @@ extern "C" {
     // Radius functions
 
     /// Experimental function.
-    /// See: [`mpcr_inf_p`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005finf_005fp)
+    /// See: [`mpcr_inf_p`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005finf_005fp)
     #[link_name = "mpcr_inf_p"]
     pub fn mpcr_inf_p(r: mpcr_srcptr) -> c_int;
     /// Experimental function.
-    /// See: [`mpcr_zero_p`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fzero_005fp)
+    /// See: [`mpcr_zero_p`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fzero_005fp)
     #[link_name = "mpcr_zero_p"]
     pub fn mpcr_zero_p(r: mpcr_srcptr) -> c_int;
     /// Experimental function.
-    /// See: [`mpcr_lt_half_p`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005flt_005fhalf_005fp)
+    /// See: [`mpcr_lt_half_p`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005flt_005fhalf_005fp)
     #[link_name = "mpcr_lt_half_p"]
     pub fn mpcr_lt_half_p(r: mpcr_srcptr) -> c_int;
     /// Experimental function.
-    /// See: [`mpcr_cmp`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fcmp)
+    /// See: [`mpcr_cmp`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fcmp)
     #[link_name = "mpcr_cmp"]
     pub fn mpcr_cmp(r: mpcr_srcptr, s: mpcr_srcptr) -> c_int;
     /// Experimental function.
-    /// See: [`mpcr_set_inf`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fset_005finf)
+    /// See: [`mpcr_set_inf`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fset_005finf)
     #[link_name = "mpcr_set_inf"]
     pub fn mpcr_set_inf(r: mpcr_ptr);
     /// Experimental function.
-    /// See: [`mpcr_set_zero`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fset_005fzero)
+    /// See: [`mpcr_set_zero`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fset_005fzero)
     #[link_name = "mpcr_set_zero"]
     pub fn mpcr_set_zero(r: mpcr_ptr);
     /// Experimental function.
-    /// See: [`mpcr_set_one`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fset_005f)
+    /// See: [`mpcr_set_one`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fset_005fone)
     #[link_name = "mpcr_set_one"]
     pub fn mpcr_set_one(r: mpcr_ptr);
     /// Experimental function.
-    /// See: [`mpcr_set`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fset)
+    /// See: [`mpcr_set`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fset)
     #[link_name = "mpcr_set"]
     pub fn mpcr_set(r: mpcr_ptr, s: mpcr_srcptr);
     /// Experimental function.
@@ -665,130 +665,130 @@ extern "C" {
     #[link_name = "mpcr_set_ui64_2si64"]
     pub fn mpcr_set_ui64_2si64(r: mpcr_ptr, mant: u64, exp: i64);
     /// Experimental function.
-    /// See: [`mpcr_max`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fmax)
+    /// See: [`mpcr_max`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fmax)
     #[link_name = "mpcr_max"]
     pub fn mpcr_max(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_get_exp`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fget_005fexp)
+    /// See: [`mpcr_get_exp`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fget_005fexp)
     #[link_name = "mpcr_get_exp"]
     pub fn mpcr_get_exp(r: mpcr_srcptr) -> i64;
     /// Experimental function.
-    /// See: [`mpcr_out_str`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fout_005fstr)
+    /// See: [`mpcr_out_str`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fout_005fstr)
     #[link_name = "mpcr_out_str"]
     pub fn mpcr_out_str(f: *mut FILE, r: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_add`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fadd)
+    /// See: [`mpcr_add`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fadd)
     #[link_name = "mpcr_add"]
     pub fn mpcr_add(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_sub`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fsub)
+    /// See: [`mpcr_sub`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fsub)
     #[link_name = "mpcr_sub"]
     pub fn mpcr_sub(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_mul`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fmul)
+    /// See: [`mpcr_mul`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fmul)
     #[link_name = "mpcr_mul"]
     pub fn mpcr_mul(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_div`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fdiv)
+    /// See: [`mpcr_div`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fdiv)
     #[link_name = "mpcr_div"]
     pub fn mpcr_div(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_mul_2ui`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fmul_005f2ui)
+    /// See: [`mpcr_mul_2ui`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fmul_005f2ui)
     #[link_name = "mpcr_mul_2ui"]
     pub fn mpcr_mul_2ui(r: mpcr_ptr, s: mpcr_srcptr, t: c_ulong);
     /// Experimental function.
-    /// See: [`mpcr_div_2ui`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fdiv_005f2ui)
+    /// See: [`mpcr_div_2ui`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fdiv_005f2ui)
     #[link_name = "mpcr_div_2ui"]
     pub fn mpcr_div_2ui(r: mpcr_ptr, s: mpcr_srcptr, t: c_ulong);
     /// Experimental function.
-    /// See: [`mpcr_sqr`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fsqr)
+    /// See: [`mpcr_sqr`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fsqr)
     #[link_name = "mpcr_sqr"]
     pub fn mpcr_sqr(r: mpcr_ptr, s: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_sqrt`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fsqrt)
+    /// See: [`mpcr_sqrt`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fsqrt)
     #[link_name = "mpcr_sqrt"]
     pub fn mpcr_sqrt(r: mpcr_ptr, s: mpcr_srcptr);
     /// Experimental function.
-    /// See: [`mpcr_sub_rnd`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fsub_005frnd)
+    /// See: [`mpcr_sub_rnd`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fsub_005frnd)
     #[link_name = "mpcr_sub_rnd"]
     pub fn mpcr_sub_rnd(r: mpcr_ptr, s: mpcr_srcptr, t: mpcr_srcptr, rnd: mpfr_rnd_t);
     /// Experimental function.
-    /// See: [`mpcr_c_abs_rnd`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fc_005fabs_005frnd)
+    /// See: [`mpcr_c_abs_rnd`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fc_005fabs_005frnd)
     #[link_name = "mpcr_c_abs_rnd"]
     pub fn mpcr_c_abs_rnd(r: mpcr_ptr, z: mpcr_srcptr, rnd: mpfr_rnd_t);
     /// Experimental function.
-    /// See: [`mpcr_add_rounding_error`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcr_005fadd_005frounding_005ferror)
+    /// See: [`mpcr_add_rounding_error`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcr_005fadd_005frounding_005ferror)
     #[link_name = "mpcr_add_rounding_error"]
     pub fn mpcr_add_rounding_error(r: mpcr_ptr, p: prec_t, rnd: mpfr_rnd_t);
 
     // Ball functions
 
     /// Experimental function.
-    /// See: [`mpcb_init`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005finit)
+    /// See: [`mpcb_init`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005finit)
     #[link_name = "mpcb_init"]
     pub fn mpcb_init(z: mpcb_ptr);
     /// Experimental function.
-    /// See: [`mpcb_clear`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fclear)
+    /// See: [`mpcb_clear`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fclear)
     #[link_name = "mpcb_clear"]
     pub fn mpcb_clear(z: mpcb_ptr);
     /// Experimental function.
-    /// See: [`mpcb_get_prec`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fget_005fprec)
+    /// See: [`mpcb_get_prec`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fget_005fprec)
     #[link_name = "mpcb_get_prec"]
     pub fn mpcb_get_prec(z: mpcb_srcptr) -> prec_t;
     /// Experimental function.
-    /// See: [`mpcb_set`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fset)
+    /// See: [`mpcb_set`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fset)
     #[link_name = "mpcb_set"]
     pub fn mpcb_set(z: mpcb_ptr, z1: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_set_inf`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fset_005finf)
+    /// See: [`mpcb_set_inf`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fset_005finf)
     #[link_name = "mpcb_set_inf"]
     pub fn mpcb_set_inf(z: mpcb_ptr);
     /// Experimental function.
-    /// See: [`mpcb_set_c`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fset_005fc)
+    /// See: [`mpcb_set_c`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fset_005fc)
     #[link_name = "mpcb_set_c"]
     pub fn mpcb_set_c(z: mpcb_ptr, c: mpc_srcptr, prec: prec_t, err_re: c_ulong, err_im: c_ulong);
     /// Experimental function.
-    /// See: [`mpcb_set_ui_ui`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fset_005fui_005fui)
+    /// See: [`mpcb_set_ui_ui`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fset_005fui_005fui)
     #[link_name = "mpcb_set_ui_ui"]
     pub fn mpcb_set_ui_ui(z: mpcb_ptr, re: c_ulong, im: c_ulong, prec: prec_t);
     /// Experimental function.
-    /// See: [`mpcb_neg`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fneg)
+    /// See: [`mpcb_neg`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fneg)
     #[link_name = "mpcb_neg"]
     pub fn mpcb_neg(z: mpcb_ptr, z1: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_add`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fadd)
+    /// See: [`mpcb_add`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fadd)
     #[link_name = "mpcb_add"]
     pub fn mpcb_add(z: mpcb_ptr, z1: mpcb_srcptr, z2: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_mul`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fmul)
+    /// See: [`mpcb_mul`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fmul)
     #[link_name = "mpcb_mul"]
     pub fn mpcb_mul(z: mpcb_ptr, z1: mpcb_srcptr, z2: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_sqr`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fsqr)
+    /// See: [`mpcb_sqr`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fsqr)
     #[link_name = "mpcb_sqr"]
     pub fn mpcb_sqr(z: mpcb_ptr, z1: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_pow_ui`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fpow_005fui)
+    /// See: [`mpcb_pow_ui`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fpow_005fui)
     #[link_name = "mpcb_pow_ui"]
     pub fn mpcb_pow_ui(z: mpcb_ptr, z1: mpcb_srcptr, e: c_ulong);
     /// Experimental function.
-    /// See: [`mpcb_sqrt`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fsqrt)
+    /// See: [`mpcb_sqrt`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fsqrt)
     #[link_name = "mpcb_sqrt"]
     pub fn mpcb_sqrt(z: mpcb_ptr, z1: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_div`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fdiv)
+    /// See: [`mpcb_div`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fdiv)
     #[link_name = "mpcb_div"]
     pub fn mpcb_div(z: mpcb_ptr, z1: mpcb_srcptr, z2: mpcb_srcptr);
     /// Experimental function.
-    /// See: [`mpcb_div_2ui`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fdiv_005f2ui)
+    /// See: [`mpcb_div_2ui`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fdiv_005f2ui)
     #[link_name = "mpcb_div_2ui"]
     pub fn mpcb_div_2ui(z: mpcb_ptr, z1: mpcb_srcptr, e: c_ulong);
     /// Experimental function.
-    /// See: [`mpcb_can_round`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fcan_005fround)
+    /// See: [`mpcb_can_round`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fcan_005fround)
     #[link_name = "mpcb_can_round"]
     pub fn mpcb_can_round(z: mpcb_srcptr, prec_re: prec_t, prec_im: prec_t, rnd: rnd_t) -> c_int;
     /// Experimental function.
-    /// See: [`mpcb_round`](../C/MPC/constant.Basic_Arithmetic.html#index-mpcb_005fround)
+    /// See: [`mpcb_round`](../C/MPC/constant.Ball_Arithmetic.html#index-mpcb_005fround)
     #[link_name = "mpcb_round"]
     pub fn mpcb_round(c: mpc_ptr, z: mpcb_srcptr, rnd: rnd_t) -> c_int;
 }
