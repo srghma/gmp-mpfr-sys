@@ -107,6 +107,10 @@ pub struct mpz_t {
     pub d: NonNull<limb_t>,
 }
 
+/// See: [`mpz_t`](#mpz_t)
+pub type MpzT = mpz_t;
+
+
 /// See: [`mpq_t`](../C/GMP/constant.GMP_Basics.html#index-mpq_005ft)
 /// and [Rational Internals](../C/GMP/constant.Internals.html#Rational-Internals)
 ///
@@ -701,6 +705,8 @@ pub const unsafe extern "C" fn mpz_sgn(op: mpz_srcptr) -> c_int {
         (size > 0) as c_int
     }
 }
+
+pub use mpz_sgn as mpz_sgn_impl;
 extern "C" {
     /// See: [`mpz_and`](../C/GMP/constant.Integer_Functions.html#index-mpz_005fand)
     #[link_name = "__gmpz_and"]
@@ -1836,3 +1842,47 @@ mod tests {
         }
     }
 }
+
+pub use mpz_add as __gmpz_add;
+pub use mpz_add_ui as __gmpz_add_ui;
+pub use mpz_and as __gmpz_and;
+pub use mpz_clear as __gmpz_clear;
+pub use mpz_cmp as __gmpz_cmp;
+pub use mpz_cmp_si as __gmpz_cmp_si;
+pub use mpz_cmp_ui as __gmpz_cmp_ui;
+pub use mpz_divexact as __gmpz_divexact;
+pub use mpz_fdiv_q_2exp as __gmpz_fdiv_q_2exp;
+pub use mpz_fdiv_r_2exp as __gmpz_fdiv_r_2exp;
+pub use mpz_fits_sint_p as __gmpz_fits_sint_p;
+pub use mpz_fits_uint_p as __gmpz_fits_uint_p;
+pub use mpz_gcd as __gmpz_gcd;
+pub use mpz_get_si as __gmpz_get_si;
+pub use mpz_get_ui as __gmpz_get_ui;
+pub use mpz_getlimbn as __gmpz_getlimbn;
+pub use mpz_init as __gmpz_init;
+pub use mpz_init_set as __gmpz_init_set;
+pub use mpz_init_set_si as __gmpz_init_set_si;
+pub use mpz_init_set_str as __gmpz_init_set_str;
+pub use mpz_init_set_ui as __gmpz_init_set_ui;
+pub use mpz_ior as __gmpz_ior;
+pub use mpz_mul as __gmpz_mul;
+pub use mpz_mul_2exp as __gmpz_mul_2exp;
+pub use mpz_mul_si as __gmpz_mul_si;
+pub use mpz_mul_ui as __gmpz_mul_ui;
+pub use mpz_neg as __gmpz_neg;
+pub use mpz_pow_ui as __gmpz_pow_ui;
+pub use mpz_set as __gmpz_set;
+pub use mpz_size as __gmpz_size;
+pub use mpz_sizeinbase as __gmpz_sizeinbase;
+pub use mpz_sub as __gmpz_sub;
+pub use mpz_sub_ui as __gmpz_sub_ui;
+pub use mpz_swap as __gmpz_swap;
+pub use mpz_tdiv_q as __gmpz_tdiv_q;
+pub use mpz_tdiv_q_2exp as __gmpz_tdiv_q_2exp;
+pub use mpz_tdiv_q_ui as __gmpz_tdiv_q_ui;
+pub use mpz_tdiv_qr as __gmpz_tdiv_qr;
+pub use mpz_tdiv_r as __gmpz_tdiv_r;
+pub use mpz_xor as __gmpz_xor;
+pub use mpz_set_ui as __gmpz_set_ui;
+pub use mpz_set_si as __gmpz_set_si;
+pub use mpz_set_str as __gmpz_set_str;
